@@ -1,0 +1,35 @@
+Сервер:
+kozlovzb.beget.tech
+Логин:
+kozlovzb
+Пароль:
+DZIkYxsLdtT0
+
+
+подключение
+ssh kozlovzb@kozlovzb.beget.tech
+password   DZIkYxsLdtT0
+
+
+зависимости
+pip install g4f
+pip install pyTelegramBotAPI
+
+
+
+запуск в фоне
+/home/k/kozlovzb/kozlovzb.beget.tech/bot
+
+
+запуск в фоне
+nohup python3 /home/k/kozlovzb/kozlovzb.beget.tech/bot/gpt.py > gpt.log 2>&1 &
+
+проверка
+ps aux | grep gpt.py
+
+остановка
+pkill -f bot.py
+
+
+
+
